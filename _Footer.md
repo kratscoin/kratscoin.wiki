@@ -41,9 +41,9 @@ https://www.AntPool.com/download.htm?m=tools
 
 * stratum server address: 
 
-①stratum+tcp://one.kratscoin.org:3008
-②stratum+tcp://one.kratscoin.org:3032
-③stratum+tcp://one.kratscoin.org:3256
+stratum+tcp://one.kratscoin.org:3008
+stratum+tcp://one.kratscoin.org:3032
+stratum+tcp://one.kratscoin.org:3256
                   
 * Set up workers and connect to kratscoin pool (worker name is sub-account name + suffix, 
 for example, sub-account: always; the first worker could be named as: always.01, the second: always.02 and so on)
@@ -60,17 +60,17 @@ _(Note: As long as one of the three stratum server addresses is Alive, the conne
 
 Parameters under Miner Status:
 
-A: Operation time          
+A: Operation time
 B: Miner hash rate
 C: Pool connection status, “Alive” means connected
 D: Error rate, normally lower than 0.03%
-E: Number of Hash boards     
+E: Number of Hash boards
 F: Number of chips detected in the chain
 G: ASIC frequency setting
-H: Hash rate of each hash board  
-I: Hash board temperature  
+H: Hash rate of each hash board
+I: Hash board temperature
 J: ASIC temperature
-K: ASIC status, “O” indicates OK; “X” indicates error; “-” indicates dead  
+K: ASIC status, “O” indicates OK; “X” indicates error; “-” indicates dead
 L: Fan speed
 
 
