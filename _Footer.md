@@ -41,9 +41,9 @@ https://www.AntPool.com/download.htm?m=tools
 
 * stratum server address: 
 
-stratum+tcp://one.kratscoin.org:3008
-stratum+tcp://one.kratscoin.org:3032
-stratum+tcp://one.kratscoin.org:3256
+* stratum+tcp://one.kratscoin.org:3008
+* stratum+tcp://one.kratscoin.org:3032
+* stratum+tcp://one.kratscoin.org:3256
                   
 * Set up workers and connect to kratscoin pool (worker name is sub-account name + suffix, 
 for example, sub-account: always; the first worker could be named as: always.01, the second: always.02 and so on)
