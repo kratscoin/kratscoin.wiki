@@ -60,17 +60,17 @@ _(Note: As long as one of the three stratum server addresses is Alive, the conne
 
 Parameters under Miner Status:
 
-A: Operation time
-B: Miner hash rate
-C: Pool connection status, “Alive” means connected
-D: Error rate, normally lower than 0.03%
-E: Number of Hash boards
-F: Number of chips detected in the chain
-G: ASIC frequency setting
-H: Hash rate of each hash board
-I: Hash board temperature
-J: ASIC temperature
-K: ASIC status, “O” indicates OK; “X” indicates error; “-” indicates dead
-L: Fan speed
+* A: Operation time
+* B: Miner hash rate
+* C: Pool connection status, “Alive” means connected
+* D: Error rate, normally lower than 0.03%
+* E: Number of Hash boards
+* F: Number of chips detected in the chain
+* G: ASIC frequency setting
+* H: Hash rate of each hash board
+* I: Hash board temperature
+* J: ASIC temperature
+* K: ASIC status, “O” indicates OK; “X” indicates error; “-” indicates dead
+* L: Fan speed
 
 
