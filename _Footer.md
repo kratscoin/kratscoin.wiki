@@ -14,7 +14,7 @@ Kratscoin is mined using a cryptographic algorithm (SHA-256). Using Antminer S9 
 
 * Go to “_Worker IP Configuration Tools V1.0_” to download. Requirement: Miner must be connected with a network cable and powered on; Your computer and your miner need to be in the same IP range (For example, miner’s IP is 192.168.0.2; computer’s IP is 192.168.0.67; Then they are in same IP range). Detailed information please refer to the downloaded manual. (Hint: If a warning pops up by downloading, please close the anti-virus software on the computer. This software is completely safe.)
 
-![](https://ibb.co/M6g0HSN)
+![](<a href="https://ibb.co/M6g0HSN"><img src="https://i.ibb.co/zJmvgxf/Picture1.png" alt="Picture1" border="0"></a>)
 
 ![](https://imgur.com/Ve6PfZn)
 
