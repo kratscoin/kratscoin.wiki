@@ -120,15 +120,15 @@ https://www.AntPool.com/download.htm?m=tools
 * stratum+tcp://one.kratscoin.org:3032
 * stratum+tcp://one.kratscoin.org:3256
                   
-* 设置工人并连接到Kratscoin矿池（工人名称为 子帐户名称 + 后缀，例如，子帐户：always；第一工人为：always.01，第二工人为：always.01，依此类推）
+* 设置矿工并连接到Kratscoin矿池（矿工名称为 子帐户名称 + 后缀，例如，子帐户：always；第一矿工为：always.01，第二矿工为：always.01，依此类推）
 
-* Fill in three stratum server addresses to miner backstage (recommended to fill one same worker name for the three server addresses, 123 could be taken as password). Click “Save & Apply” to run the miner.
+* 填写三个层次服务器地址以在矿工后台（建议为三个服务器地址填​​写一个矿工，可以将123用作密码）。点击“保存并应用”以运行矿工 *
 
 <a href="https://ibb.co/jzyCnmx"><img src="https://i.ibb.co/MfczFrj/Picture7.png" alt="Picture7" border="0"></a>
 
 * 保持挖矿机运行10分钟左右;从挖矿机信息页面检查挖矿机状 态下的哈希率、温度等参数
 
-_(Note: As long as one of the three stratum server addresses is Alive, the connection would be ok. For once the primary server is in Dead state, miner will switch to the second address automatically, and this will not impact your earnings.)_
+_(只要三个地层服务器地址中的 一个是Alive，连接就可以了。因为 一旦主服务器处于死状态，矿工会自动切换到第二个地址，这不会影响你的收益)_
 
 <a href="https://ibb.co/8gqsyvQ"><img src="https://i.ibb.co/v4pqNyM/Picture8.png" alt="Picture8" border="0"></a>
 
