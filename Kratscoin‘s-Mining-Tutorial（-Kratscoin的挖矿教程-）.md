@@ -132,7 +132,7 @@ _(只要三个地层服务器地址中的 一个是Alive，连接就可以了。
 
 <a href="https://ibb.co/8gqsyvQ"><img src="https://i.ibb.co/v4pqNyM/Picture8.png" alt="Picture8" border="0"></a>
 
-Parameters under Miner Status:
+矿工状态下的参数：
 
 * A: 操作时间
 * B: 矿工哈希率
