@@ -120,8 +120,7 @@ https://www.AntPool.com/download.htm?m=tools
 * stratum+tcp://one.kratscoin.org:3032
 * stratum+tcp://one.kratscoin.org:3256
                   
-* Set up workers and connect to kratscoin pool (worker name is sub-account name + suffix, 
-for example, sub-account: always; the first worker could be named as: always.01, the second: always.02 and so on)
+* 设置工人并连接到Kratscoin矿池（工人名称为 子帐户名称 + 后缀，例如，子帐户：always；第一工人为：always.01，第二工人为：always.01，依此类推）
 
 * Fill in three stratum server addresses to miner backstage (recommended to fill one same worker name for the three server addresses, 123 could be taken as password). Click “Save & Apply” to run the miner.
 
