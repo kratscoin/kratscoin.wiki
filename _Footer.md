@@ -1,1 +1,1 @@
-For more information and enquire, please email to info@kratscoin.org
+For more informations and enquires, please email to info@kratscoin.org
